@@ -5,17 +5,27 @@ AI 영상을 처음 만드는 분이 Claude와 묻고 답하면서 **10초짜리
 ## 1. 준비
 
 1. [higgsfield.ai/mcp](https://higgsfield.ai/mcp)에서 **Claude**를 고르고 **Add Higgsfield to Claude**를 누른 뒤 로그인합니다.
+   - 이름: `Higgsfield`
+   - 주소: `https://mcp.higgsfield.ai/mcp`
 2. Claude에서 새 채팅을 열고 모델을 **Opus 5.6**으로 고릅니다.
 3. 힉스필드 커넥터가 켜져 있는지 확인합니다.
 
 영상과 이미지를 만들 때는 힉스필드 크레딧이 듭니다. 만들기 전에 Claude가 얼마인지 먼저 알려 줍니다.
 
+## 받은 파일에 든 것
+
+| 파일 | 쓰는 곳 |
+|---|---|
+| `01_사용설명서.pdf` | 연결, 스킬 올리기, 여덟 단계 안내 |
+| `02_muse-first-scene.zip` | Claude에 그대로 올리는 스킬 |
+| `03_붙여넣기문장.txt` | 스킬 없이 쓰는 글과 연습 세 개 |
+
 ## 2. 시작하는 방법 (둘 중 하나)
 
 ### 방법 A. 스킬로 시작
 
-1. [muse-first-scene.zip](https://github.com/leeolabkorea/muse-video2-prompt-frame/raw/main/first-scene-kit/muse-first-scene.zip)을 내려받습니다. 압축은 풀지 않습니다.
-2. Claude의 스킬(Skills) 메뉴에서 파일을 올립니다. 메뉴가 안 보이면 설정에서 코드 실행 기능이 켜져 있는지 확인하세요.
+1. **[muse_first_scene_kit.zip 내려받기](https://github.com/leeolabkorea/muse-video2-prompt-frame/raw/main/first-scene-kit/muse_first_scene_kit.zip)**
+2. 받은 파일의 압축을 **한 번만** 풉니다. 안에 든 `02_muse-first-scene.zip`은 풀지 말고 그대로 Claude의 스킬(Skills) 메뉴에 올립니다. 메뉴가 안 보이면 설정에서 코드 실행 기능이 켜져 있는지 확인하세요.
 3. 새 채팅에 **"첫 장면 만들자"** 라고 씁니다.
 
 ### 방법 B. 글을 붙여 넣어 시작
