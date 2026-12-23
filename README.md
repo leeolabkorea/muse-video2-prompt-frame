@@ -6,7 +6,7 @@
 Meta의 영상 모델 **Muse Video 2** 프롬프트를 '룩(고정) + 컷(샷별 초 단위)' 두 층으로 써 주는 Claude 스킬입니다.
 LEEOLAB(리오랩)이 단편 두 편을 만들며 쓴 틀의 기본판이며, Meta 공식 가이드를 바탕으로 실제 작업에서 부딪힌 것을 더했습니다.
 
-- 제작기 영상: [유튜브 링크]
+- 제작기 영상: https://youtu.be/H29rd17G-Ic
 - Meta 공식 가이드: https://dev.meta.ai/docs/skills/muse-video-2-guide.md
 
 ## 들어 있는 것
