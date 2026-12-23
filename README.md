@@ -1,3 +1,6 @@
+> **AI 영상이 처음이라면 → [첫 장면 키트](first-scene-kit/README.md)**
+> Claude가 하나씩 물어보면서 10초짜리 첫 장면을 함께 만듭니다. 붙여 넣는 글과 연습 세 개도 들어 있습니다.
+
 # Muse Video 2 기본 프롬프트 틀 (Claude 스킬)
 
 Meta의 영상 모델 **Muse Video 2** 프롬프트를 '룩(고정) + 컷(샷별 초 단위)' 두 층으로 써 주는 Claude 스킬입니다.
